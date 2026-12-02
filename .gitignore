@@ -1,0 +1,14 @@
+# Compiled C engine
+lns
+lns.exe
+
+# Python
+__pycache__/
+
+# Challenge data and generated plans (keep these local)
+world-*.json
+plan*.json
+routes*.json
+*.w[0-9]*.json
+runs/
+tier*/
