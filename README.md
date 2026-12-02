@@ -5,6 +5,8 @@ Plans routes for the HackIllinois 2027 Saloon Rush challenge.
 ## Setup (once)
 
 ```bash
+git clone https://github.com/evanlin23/saloon-rush
+cd saloon-rush
 python3 run.py setup
 ```
 
